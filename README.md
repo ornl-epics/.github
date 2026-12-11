@@ -1,2 +1,2 @@
-# .github
-Contributions from ORNL to the EPICS Collaboration
+# ORNL-EPICS.github
+Contributions from [ORNL](https://www.ornl.gov) to the [EPICS](https://epics-controls.org) Collaboration
